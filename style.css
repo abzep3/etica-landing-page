@@ -1,0 +1,312 @@
+/* style.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #34495e;
+  color: white;
+  padding: 1.5em;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+#lema {
+  font-style: italic;
+  margin-top: 0.5em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #ecf0f1;
+  padding: 1em;
+  gap: 0.5em;
+}
+
+nav button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+  background-color: #2980b9;
+}
+
+main {
+  padding: 2em;
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 8px;
+}
+
+main h2, main h3 {
+  color: #2c3e50;
+}
+
+main ul {
+  padding-left: 1.2em;
+}
+
+main iframe {
+  margin-top: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.principios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-top: 1em;
+  justify-content: center;
+}
+
+.principio-btn {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.principio-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+  background: linear-gradient(135deg, #5dade2, #2471a3);
+}
+
+.principio-btn,
+.voto-btn {
+  background-color: #4CAF50; /* Verde inspirador */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.principio-btn:hover,
+.voto-btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.principios-grid,
+.votos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+
+.reflexion-btn {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.reflexion-btn:hover {
+  background-color: #1976D2;
+  transform: scale(1.05);
+}
+
+.reflexiones-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+
+.portada {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #f0f4f8, #e0ecf4);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.portada-texto {
+  max-width: 600px;
+  text-align: left;
+}
+
+.titulo-proyecto {
+  font-size: 2.5em;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.nombre-autor {
+  font-size: 1.5em;
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.frase-inspiradora {
+  font-style: italic;
+  font-size: 1.2em;
+  color: #2980b9;
+  margin-bottom: 20px;
+}
+
+.descripcion {
+  font-size: 1em;
+  color: #555;
+  line-height: 1.6;
+}
+
+.portada-imagen img {
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#contenido {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+#menu button {
+  transition: all 0.3s ease;
+  background-color: #f0f0f0;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#menu button:hover {
+  background-color: #0077cc;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  animation: slideDown 0.8s ease-out;
+}
+
+header p#lema {
+  animation: fadeIn 1.2s ease-in;
+  font-style: italic;
+  color: #555;
+}
+
+@keyframes slideDown {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+body {
+  background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+  transition: background 0.5s ease;
+}
+
+
+/* NAV BAR */
+#menu {
+  background-color: #1e2a38; /* fondo oscuro para contraste */
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-bottom: 2px solid #0077cc;
+}
+
+/* BOTONES DEL NAV */
+#menu button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#menu button:hover {
+  background-color: #005fa3;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+body {
+  background-image: url('img/fondo.jpg'); 
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+}
